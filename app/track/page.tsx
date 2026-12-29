@@ -1,0 +1,1 @@
+export default function Track(){return <main className="section"><div className="eyebrow">ORDER UPDATES</div><h2>TRACK YOUR ORDER</h2><p className="muted">Order lookup will be enabled after customer authentication and verified order-contact details are configured.</p><a className="button" href="/">BACK TO STORE</a></main>}
